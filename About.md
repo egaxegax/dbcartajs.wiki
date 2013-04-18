@@ -1,5 +1,3 @@
-# About
-
 HTML5 Canvas map with some Proj4js projections. Pure javascript and serverless. Draw, color, move, zoom map and objects.
 
 # More
